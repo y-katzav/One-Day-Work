@@ -1,0 +1,24 @@
+{
+  "name": "shiftfill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ShiftFill - On-Demand Workforce Replacement App",
+  "workspaces": [
+    "backend",
+    "mobile",
+    "shared"
+  ],
+  "scripts": {
+    "backend:dev": "cd backend && npm run start:dev",
+    "backend:build": "cd backend && npm run build",
+    "backend:test": "cd backend && npm test",
+    "mobile:start": "cd mobile && npm start",
+    "mobile:android": "cd mobile && npm run android",
+    "mobile:ios": "cd mobile && npm run ios",
+    "seed": "cd backend && npm run seed",
+    "lint": "cd backend && npm run lint"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
